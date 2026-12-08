@@ -625,12 +625,28 @@
   flex-shrink:0;
 }
 
-.gol-tipo{
-  font-size:10px;
-  color:#e05a3f !important;
-  font-weight:700;
-  margin-left:2px;
-  flex-shrink:0;
+.gol-tipo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  margin-left: 5px;
+  border-radius: 3px;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+/* Gol de penal */
+.gol-tipo.penal {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
 }
 
 .gol-colon .gol-name,
