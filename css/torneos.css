@@ -674,6 +674,12 @@
   border-color: #888 !important;
 }
 
+/* Indicadores dentro de la celda del minuto */
+.gol-min .gol-tipo {
+  margin-left: 2px;
+  vertical-align: middle;
+  font-style: normal;
+}
 .gol-colon .gol-name,
 .gol-rival .gol-name{
   background:transparent !important;
