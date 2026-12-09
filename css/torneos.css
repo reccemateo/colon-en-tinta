@@ -649,8 +649,9 @@
 
 /* Gol de penal */
 .gol-tipo.penal {
-  width: 12px;
-  padding: 0;
+  min-width: 12px;
+  width: auto;
+  padding: 0 3px;
   background: #fff;
   color: #000;
   border-color: #000;
