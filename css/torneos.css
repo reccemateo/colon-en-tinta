@@ -625,43 +625,45 @@
   flex-shrink:0;
 }
 
-/* Cantidad de goles (x2, x3, etc.) */
+/* Formato común para todos los tipos de gol */
 .gol-tipo {
-  color: #d9534f;
-  font-size: 11px;
-  font-weight: bold;
-  margin-left: 4px;
-}
-
-/* Formato de los iconos */
-.gol-tipo.penal,
-.gol-tipo.en-contra {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 12px;
   height: 12px;
+  min-width: 12px;
+  padding: 0 3px;
+  margin: 0 0 0 4px;
   box-sizing: border-box;
+  border: 1px solid #888;
   border-radius: 2px;
   font-family: Arial, sans-serif;
   font-size: 9px;
+  font-weight: bold;
   line-height: 1;
   vertical-align: middle;
+  white-space: nowrap;
+  background: #555;
+  color: #fff;
 }
 
-/* Penal */
+/* Gol de penal */
 .gol-tipo.penal {
+  width: 12px;
+  padding: 0;
   background: #fff;
   color: #000;
-  border: 1px solid #000;
+  border-color: #000;
 }
 
 /* Gol en contra */
 .gol-tipo.en-contra {
+  width: 16px;
+  padding: 0;
   background: #d9534f;
   color: #fff;
-  border: 1px solid #a32a26;
-  font-size: 7px;
+  border-color: #a32a26;
+  font-size: 8px;
 }
 
 .gol-colon .gol-name,
