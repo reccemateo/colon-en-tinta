@@ -41,9 +41,33 @@ const e = v => decodificar(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
     return title('🎽','Equipos')+`<div class="rotulo">Participantes (${cells.length})</div><table class="equipos-tabla"><tbody>${rows}</tbody></table>`+(d.referencias?.length?`<div class="ref" role="note"><div class="ref-list">${d.referencias.map(([cl,t])=>`<div class="ref-item"><span class="ref-ico ${e(cl)}"></span><span>${e(t)}</span></div>`).join('')}</div></div>`:'');
   }
   function goles(gs,r) {
-    const cl=colon(r)?'gol-colon':'gol-rival';
-    return `<div class="goles">${(gs||[]).map(g=>{if(typeof g==='string')g={nombre:g}; const badges=(g.marcas||[]).map(([c,t])=>`<span class="gol-tipo${c?' '+e(c):''}">${e(t)}</span>`).join(''); return `<div class="${cl}"><span class="gol-icon">⚽</span>${g.minuto!=null?`<span class="gol-min">${e(g.minuto)}</span>`:''}<span class="gol-name${g.penalAntiguo?' penal':''}">${e(g.nombre)}${badges}</span></div>`;}).join('') || `<div class="${cl}"></div>`}</div>`;
-  }
+  const cl = colon(r) ? 'gol-colon' : 'gol-rival';
+
+  return `<div class="goles">${(gs || []).map(g => {
+
+    if (typeof g === 'string') {
+      g = {nombre: g};
+    } else if (Array.isArray(g)) {
+      const [nombre, ...marcas] = g;
+
+      g = {
+        nombre,
+        marcas: marcas.map(t => [
+          /^\d*P$/i.test(t) ? 'penal' :
+          t === 'EC' ? 'en-contra' : '',
+          t
+        ])
+      };
+    }
+
+    const badges = (g.marcas || []).map(([c,t]) =>
+      `<span class="gol-tipo${c ? ' ' + e(c) : ''}">${e(t)}</span>`
+    ).join('');
+
+    return `<div class="${cl}"><span class="gol-icon">⚽</span>${g.minuto != null ? `<span class="gol-min">${e(g.minuto)}</span>` : ''}<span class="gol-name${g.penalAntiguo ? ' penal' : ''}">${e(g.nombre)}${badges}</span></div>`;
+
+  }).join('') || `<div class="${cl}"></div>`}</div>`;
+}
   function partido(m) {
     const fecha=`<div class="match-dato"><span class="match-dato-fecha">${e(m.fecha)}° Fecha - ${e(m.dia)}</span>${m.estadio?`<span class="match-dato-estadio"><span class="estadio-ico"></span><span class="estadio-nom">${e(m.estadio)}</span></span>`:''}</div>`;
     if(!m.local) return `<div class="ct-box libre-box">${fecha}<div class="match-libre">LIBRE</div></div>`;
