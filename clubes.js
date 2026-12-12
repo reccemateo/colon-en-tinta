@@ -54,7 +54,8 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/4d9JhmML/Cipoletti.png"
   },
 
-  "Gimnasia y Tiro": {
+  "Gimnasia y Tiro (Salta)": {
+    nombreAlternativo1: "Gimnasia y Tiro",
     ciudad: "Salta",
     provincia: "Salta",
     pais: "Argentina",
