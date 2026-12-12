@@ -1,7 +1,12 @@
 /* Colón en Tinta — generador de torneos */
 (function (w) {
   'use strict';
-  const e = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const decodificar = v => String(v ?? '').replace(/&(?:#[0-9]+|#x[0-9a-f]+|[a-z][a-z0-9]+);/gi, entidad => {
+  const texto = document.createElement('textarea');
+  texto.innerHTML = entidad;
+  return texto.value;
+});
+const e = v => decodificar(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const key = r => Array.isArray(r) ? r[0] : r;
   const colon = r => key(r) === 'Colón' || key(r) === 'colon';
   function club(r) {
