@@ -80,7 +80,7 @@ const e = v => decodificar(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
     } return title('📜','Resumen PxP')+`<table class="pxp"><tbody>${rows}</tbody></table>`;
   }
   function posiciones(d) {
-    const rows=d.posiciones.map(([p,r,pt,pj,g,em,pe,gf,gc,dif,marca,campeon])=>`<tr class="${colon(r)?'colon':'rival'}${campeon?' tp-campeon':''}"><td class="tp-pos${marca?' '+e(marca):''}">${e(p)}</td><td class="tp-equipo">${esc(r,'tp-esc')} ${name(r)}</td>${[pt,pj,g,em,pe,gf,gc,dif].map((v,i)=>`<td class="tp-c${i===0?' tp-ptos':''}">${e(v)}</td>`).join('')}</tr>`).join('');
+    const rows=d.posiciones.map(([p,r,pt,pj,g,em,pe,gf,gc,dif,marca])=>`<tr class="${colon(r)?'colon':'rival'}${d.campeon && (Array.isArray(r)?r[0]:r)===(Array.isArray(d.campeon.equipo)?d.campeon.equipo[0]:d.campeon.equipo)?' tp-campeon':''}"><td class="tp-pos${marca?' '+e(marca):''}">${e(p)}</td><td class="tp-equipo">${esc(r,'tp-esc')} ${name(r)}</td>${[pt,pj,g,em,pe,gf,gc,dif].map((v,i)=>`<td class="tp-c${i===0?' tp-ptos':''}">${e(v)}</td>`).join('')}</tr>`).join('');
     return title('📊','Tabla de Posiciones')+`<table class="tp"><colgroup>${['pos','eq','pt','pj','g','e','p','gf','gc','dif'].map(c=>`<col class="${c}">`).join('')}</colgroup><thead><tr>${['Pos.','Equipo','Ptos.','PJ','G','E','P','GF','GC','Dif.'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${rows}</tbody><tfoot>${(d.referenciasPosiciones||[]).map(t=>`<tr><td colspan="10">${e(t)}</td></tr>`).join('')}</tfoot></table>`;
   }
   function renderizar(id,d) {
