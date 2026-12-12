@@ -17,7 +17,81 @@ window.rsClubes = {
     pais: "Argentina",
     escudo: "https://i.postimg.cc/tJS2TB1K/All-Boys.png"
   },
+  "Alianza Juventud Pringles": {
+    nombreAlternativo1: "Alianza Juv. Pringles",
+    ciudad: "San Luis",
+    provincia: "San Luis",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/Vk7dJXFN/Juventud-Unida-(San-Luis).png"
+  },
 
+  "Altos Hornos Zapla": {
+    nombreAlternativo1: "Altos Hornos Zapla (Jujuy)",
+    ciudad: "Palpalá",
+    provincia: "Jujuy",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/MTrrmgQT/Altos-Hornos-Zapla.png"
+  },
+
+  "Atlético Ledesma": {
+    ciudad: "Ledesma",
+    provincia: "Jujuy",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/jSL9LxwG/Atletico-Ledesma.png"
+  },
+
+  "Chaco For Ever": {
+    ciudad: "Resistencia",
+    provincia: "Chaco",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ZqptGS0Z/Chaco-For-Ever.png"
+  },
+
+  "Cipoletti": {
+    ciudad: "Cipoletti",
+    provincia: "Río Negro",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/4d9JhmML/Cipoletti.png"
+  },
+
+  "Gimnasia y Tiro": {
+    ciudad: "Salta",
+    provincia: "Salta",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/9XxzfdXn/Gimnasia-y-Tiro-(Salta).png"
+  },
+
+  "Independiente Rivadavia": {
+    nombreAlternativo1: "Indep'te Rivadavia",
+    ciudad: "Mendoza",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/FRKthyvr/Independiente-Rivadavia.png"
+  },
+
+  "Instituto": {
+    ciudad: "Córdoba",
+    provincia: "Córdoba",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/6pbD2Q4w/Instituto.png"
+  },
+
+  "Kimberley (Mar del Plata)": {
+    nombreAlternativo1: "Kimberley",
+    ciudad: "Mar del Plata",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/nrd1RXJJ/Kimberley-Mar-del-Plata.png"
+  },
+
+  "San Martín (Tucumán)": {
+    nombreAlternativo1: "San Martín",
+    ciudad: "San Miguel de Tuc.",
+    provincia: "Tucumán",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/q7Zv2MjT/San-Martin-Tucuman.png"
+  },
+  
   "Argentinos Juniors": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
