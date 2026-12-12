@@ -102,7 +102,7 @@ const e = v => decodificar(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
     const root=typeof id==='string'?document.getElementById(id):id;
     if(!root) throw new Error('Contenedor de torneo no encontrado');
     try {let html=''; if(d.formato)html+=`<div class="sec">${title('📘','Formato')}<div class="sec-item">${e(d.formato.cantidad)}</div>${d.formato.parrafos.map(t=>`<div class="sec-p">${e(t)}</div>`).join('')}</div>`;
-      if(d.equipos)html+=equipos(d); if(d.fixture)html+=title('📅','Fixture')+d.fixture.map(partido).join(''); if(d.resumenPorRueda>0)html+=resumen(d); if(d.posiciones)html+=posiciones(d);
+      if(d.equipos)html+=equipos(d); if(d.fixture)html+=title('📅',d.tituloFixture || 'Fixture')+d.fixture.map(partido).join(''); if(d.resumenPorRueda>0)html+=resumen(d); if(d.posiciones)html+=posiciones(d);
       for(const n of d.notas||[])html+=`<div class="nota ${e(n.tipo)}"><div class="nota-tit">${e(n.titulo)}</div>${(n.equipos||[]).map(x=>`<div class="nota-eq"><span class="nota-eq-main">${esc(x.equipo,'nota-esc')}${name(x.equipo)}</span><span class="nota-eq-motivo">${e(x.motivo)}</span></div>`).join('')}</div>`;
       if(d.campeon){const c=d.campeon;html+=`<div class="campeon"><div class="tit"><span>🏆⭐</span><span class="club">${esc(c.equipo,'esc')} ${name(c.equipo)}</span><span class="detalle"><i>${e(c.detalle)}</i></span></div><div class="torneo"><i>${e(c.torneo)}</i></div></div>`;} root.innerHTML=html;
     }catch(err){root.textContent='No se pudo cargar el torneo: '+err.message; throw err;}
