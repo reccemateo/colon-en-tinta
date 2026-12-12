@@ -25,8 +25,8 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/Vk7dJXFN/Juventud-Unida-(San-Luis).png"
   },
 
-  "Altos Hornos Zapla": {
-    nombreAlternativo1: "Altos Hornos Zapla (Jujuy)",
+  "Altos Hornos Zapla (Jujuy)": {
+    nombreAlternativo1: "Altos Hornos Zapla",
     ciudad: "Palpalá",
     provincia: "Jujuy",
     pais: "Argentina",
