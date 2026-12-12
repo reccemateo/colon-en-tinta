@@ -2,7 +2,7 @@ window.rsClubes = {
 
   /* ===== COLÓN ===== */
 
-  "colon": {
+  "Colón": {
   ciudad: "Santa Fe",
   provincia: "Santa Fe",
   pais: "Argentina",
