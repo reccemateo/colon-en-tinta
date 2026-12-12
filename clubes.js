@@ -3,77 +3,193 @@ window.rsClubes = {
   /* ===== COLÓN ===== */
 
   "colon": {
-    nombre: "Colón",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/prTC4yRy/Colon.png"
-  },
+  ciudad: "Santa Fe",
+  provincia: "Santa Fe",
+  pais: "Argentina",
+  escudo: "https://i.postimg.cc/prTC4yRy/Colon.png"
+},
 
   /* ===== CLUBES ARGENTINOS ===== */
 
-  "atletico_rafaela": {
-    nombre: "Atlético de Rafaela",
+"All Boys": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/tJS2TB1K/All-Boys.png"
+  },
+
+  "Argentinos Juniors": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/vmqYrSq3/Argentinos-Juniors.png"
+  },
+
+  "Atlético de Rafaela": {
+    nombreAlternativo1: "Atlético Rafaela",
+    ciudad: "Rafaela",
+    provincia: "Santa Fe",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/pddrHbyN/Atletico-de-Rafaela.png"
-  }, 
-  "atletico_tucuman": {
-    nombre: "Atlético Tucumán",
+  },
+
+  "Atlético Tucumán": {
+    ciudad: "San Miguel de Tuc.",
+    provincia: "Tucumán",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/Tws3sKfg/Atletico-Tucuman.png"
   },
-  "chacarita_juniors": {
-    nombre: "Chacarita Juniors",
+
+  "Boca Juniors": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/4xz68pV2/Boca-Juniors.png"
+  },
+
+  "Chacarita Juniors": {
+    ciudad: "Villa Maipú",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/pLdkjJWF/Chacarita-Juniors.png"
   },
-  "deportivo_espanol": {
-    nombre: "Deportivo Español",
+
+  "Deportivo Español": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/TwjS0q4B/Deportivo-Espanol.png"
   },
-  "estudiantes_lp": {
-    nombre: "Estudiantes (La Plata)",
+
+  "Estudiantes (La Plata)": {
+    nombreAlternativo1: "Estudiantes",
+    ciudad: "La Plata",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/L6yKJZJK/Estudiantes.png"
   },
-  "general_lamadrid": {
-    nombre: "General Lamadrid",
+
+  "Ferro Carril Oeste": {
+    nombreAlternativo1: "Ferro",
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/MHL2XvDg/Ferro.png"
+  },
+
+  "General Lamadrid": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/gJvCXZCL/General-Lamadrid.png"
   },
-  "gimnasia_lp": {
-    nombre: "Gimnasia y Esgrima (La Plata)",
+
+  "Gimnasia y Esgrima (La Plata)": {
+    nombreAlternativo1: "Gimnasia y Esgrima",
+    ciudad: "La Plata",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/8c6bbMtm/Gy-E-La-Plata.png"
   },
-  "independiente": {
-    nombre: "Independiente",
+
+  "Huracán": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/j5n1G0L4/Huracansvg.png"
+  },
+
+  "Independiente": {
+    ciudad: "Avellaneda",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/bwvCWCYV/Independiente.png"
   },
-  "racing": {
-    nombre: "Racing Club",
+
+  "Newell's Old Boys": {
+    ciudad: "Rosario",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ZY6mRgLw/Newell-s.png"
+  },
+
+  "Platense": {
+    ciudad: "Vicente López",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/RCjrNYsp/Platense.png"
+  },
+
+  "Quilmes": {
+    ciudad: "Quilmes",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/9QNWksbD/Quilmes.png"
+  },
+
+  "Racing Club": {
+    ciudad: "Avellaneda",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/TYBf3DLx/Racing.png"
   },
-  "racing_cba": {
-    nombre: "Racing (Córdoba)",
+
+  "Racing (Córdoba)": {
+    nombreAlternativo1: "Racing",
+    ciudad: "Córdoba",
+    provincia: "Córdoba",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/h4X7yNd6/Racing-(Cordoba).png"
   },
-  "river_plate": {
-    nombre: "River Plate",
+
+  "River Plate": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/sDzDYSfv/River-Plate.png"
   },
-  "rosario_central": {
-    nombre: "Rosario Central",
+
+  "Rosario Central": {
+    ciudad: "Rosario",
+    provincia: "Santa Fe",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/GthTfzS5/Rosario-Central.png"
   },
-  "san_lorenzo": {
-    nombre: "San Lorenzo",
+
+  "San Lorenzo": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/L6jgR25P/San-Lorenzo.png"
+  },
+
+  "Talleres (Córdoba)": {
+    nombreAlternativo1: "Talleres",
+    ciudad: "Córdoba",
+    provincia: "Córdoba",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/yYVCYCTC/Talleres-Cba.png"
+  },
+
+  "Tigre": {
+    ciudad: "Victoria",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/PqWXDpTt/Tigre.png"
+  },
+
+  "Unión": {
+    ciudad: "Santa Fe",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/6qyCHt3z/Union.png"
+  },
+
+  "Vélez Sarsfield": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/KYPmY4Fr/VS.png"
   },
 
   /* ===== CLUBES INTERNACIONALES ===== */
