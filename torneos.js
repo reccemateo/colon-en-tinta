@@ -26,19 +26,34 @@ const e = v => decodificar(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
   }
   const title = (ico,t) => `<div class="sec-tit"><span class="ico">${ico}</span><span class="txt">${e(t)}</span></div>`;
   function equipos(d) {
-    const cells = d.equipos.map(item => {
-  if (Array.isArray(item)) {
-    const [id, segundo, tercero] = item;
-    item = {
-      equipo: typeof segundo === 'number' ? [id, segundo] : id,
-      marca: typeof segundo === 'string' ? segundo : tercero
-    };
-  }
-  const r = item.equipo ?? item, c = club(r);
-      return `<td${colon(r)?' class="eq-colon"':''}><div class="eq-card">${item.marca?`<span class="eq-badge ${e(item.marca)}"></span>`:''}${esc(r,'eq-esc')}<div class="eq-nom">${name(r)}</div><div class="eq-ciu">${e(c.ciudad)}</div><div class="eq-pro">${e(c.provincia || c.pais)}</div></div></td>`;
-    });
-    let rows=''; for(let i=0;i<cells.length;i+=4) rows += '<tr>'+cells.slice(i,i+4).join('')+'</tr>';
-    return title('🎽','Equipos')+`<div class="rotulo">Participantes (${cells.length})</div><table class="equipos-tabla"><tbody>${rows}</tbody></table>`+(d.referencias?.length?`<div class="ref" role="note"><div class="ref-list">${d.referencias.map(([cl,t])=>`<div class="ref-item"><span class="ref-ico ${e(cl)}"></span><span>${e(t)}</span></div>`).join('')}</div></div>`:'');
+    const grupos = Array.isArray(d.equipos)
+      ? [["Participantes", d.equipos]]
+      : Object.entries(d.equipos);
+
+    const tablas = grupos.map(([rotulo, lista]) => {
+      const cells = lista.map(item => {
+        if (Array.isArray(item)) {
+          const [id, segundo, tercero] = item;
+          item = {
+            equipo: typeof segundo === 'number' ? [id, segundo] : id,
+            marca: typeof segundo === 'string' ? segundo : tercero
+          };
+        }
+
+        const r = item.equipo ?? item, c = club(r);
+
+        return `<td${colon(r)?' class="eq-colon"':''}><div class="eq-card">${item.marca?`<span class="eq-badge ${e(item.marca)}"></span>`:''}${esc(r,'eq-esc')}<div class="eq-nom">${name(r)}</div><div class="eq-ciu">${e(c.ciudad)}</div><div class="eq-pro">${e(c.provincia || c.pais)}</div></div></td>`;
+      });
+
+      let rows = '';
+      for (let i = 0; i < cells.length; i += 4) {
+        rows += '<tr>' + cells.slice(i, i + 4).join('') + '</tr>';
+      }
+
+      return `<div class="rotulo">${e(rotulo)} (${cells.length})</div><table class="equipos-tabla"><tbody>${rows}</tbody></table>`;
+    }).join('');
+
+    return title('🎽','Equipos') + tablas + (d.referencias?.length?`<div class="ref" role="note"><div class="ref-list">${d.referencias.map(([cl,t])=>`<div class="ref-item"><span class="ref-ico ${e(cl)}"></span><span>${e(t)}</span></div>`).join('')}</div></div>`:'');
   }
   function goles(gs,r) {
   const cl = colon(r) ? 'gol-colon' : 'gol-rival';
