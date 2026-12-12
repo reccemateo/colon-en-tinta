@@ -1682,10 +1682,6 @@
   filter:grayscale(70%);
 }  
   
-  .notas-eliminar{
-  display:none;
-}
-  
 /* ===== CAMPEÓN -PLACA- ===== */
 .campeon{
   background:rgb(244,241,233);
