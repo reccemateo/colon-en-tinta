@@ -1404,6 +1404,51 @@
   line-height:1;
 }
 
+/* CUADRO DE DESARROLLO - IDA Y VUELTA */
+
+.cd-col:has(.cd-ida-vuelta){
+  --cd-ancho-score:68px;
+}
+
+.cd-col:has(.cd-ida-vuelta .cd-pen){
+  --cd-ancho-score:94px;
+}
+
+.cd-ida-vuelta .cd-row{
+  grid-template-columns:max-content var(--cd-ancho-score);
+  grid-template-columns:minmax(max-content,1fr) var(--cd-ancho-score);
+}
+
+.cd-ida-vuelta .cd-score{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0;
+  padding:0;
+  text-align:center;
+}
+
+.cd-col:has(.cd-ida-vuelta .cd-pen) .cd-ida-vuelta .cd-score{
+  grid-template-columns:repeat(3,minmax(0,1fr)) 26px;
+}
+
+.cd-ida-vuelta .cd-score > span{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100%;
+}
+
+.cd-ida-vuelta .cd-vuelta,
+.cd-ida-vuelta .cd-global,
+.cd-ida-vuelta .cd-pen{
+  border-left:1px solid #aaa;
+}
+
+.cd-ida-vuelta .cd-global{
+  font-weight:700;
+  background:#e5e5e5;
+}
+
 /* =========================
    LLAVES / UNIONES (SIN LÍNEAS)
 ========================= */
