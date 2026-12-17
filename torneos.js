@@ -133,7 +133,35 @@
   }
 
   function cuadro(d) {
-    return '<div class="cd">'+title('⚔','Cuadro de desarrollo')+'<div class="cd-wrap"><div class="cd-bracket">'+d.cuadro.map(c=>`<div class="cd-col ${e(c.clase)}"><div class="cd-head"><div class="cd-head-etapa">${e(c.etapa)}</div><div class="cd-head-fecha">${e(c.fecha)}</div></div>${c.partidos.map(([cl,arms,rows])=>`<div class="cd-match ${e(cl)}">${arms?'<i class="cd-arm cd-arm-top"></i><i class="cd-arm cd-arm-bottom"></i>':''}<div class="cd-box">${rows.map(([r,score,pen,co])=>`<div class="cd-row"><div class="cd-team${co?' colon':''}">${esc(r,'cd-esc')}<span class="cd-name">${name(r)}</span></div><div class="cd-score">${e(score)}${pen?`<span class="cd-pen">${e(pen)}</span>`:''}</div></div>`).join('')}</div></div>`).join('')}</div>`).join('')+'</div></div>'+(d.notaCuadro?`<div class="cd-nota">${e(d.notaCuadro)}</div>`:'')+'</div>';
+    return '<div class="cd">'+title('⚔','Cuadro de desarrollo')+
+      '<div class="cd-wrap"><div class="cd-bracket">'+
+      d.cuadro.map(c=>`
+        <div class="cd-col ${e(c.clase)}">
+          <div class="cd-head">
+            <div class="cd-head-etapa">${e(c.etapa)}</div>
+            <div class="cd-head-fecha">${e(c.fecha)}</div>
+          </div>
+          ${c.partidos.map(([cl,rows])=>`
+            <div class="cd-match ${e(cl)}">
+              <div class="cd-box">
+                ${rows.map(([r,score,pen])=>`
+                  <div class="cd-row">
+                    <div class="cd-team${c.clase==='final' && d.campeon && key(r)===key(d.campeon.equipo)?' colon':''}">
+                      ${esc(r,'cd-esc')}
+                      <span class="cd-name">${name(r)}</span>
+                    </div>
+                    <div class="cd-score">
+                      ${e(score)}${pen!=null?`<span class="cd-pen">(${e(pen)})</span>`:''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('')+'</div></div>'+
+      (d.notaCuadro?`<div class="cd-nota">${e(d.notaCuadro)}</div>`:'')+
+      '</div>';
   }
 
   function partido(m) {
