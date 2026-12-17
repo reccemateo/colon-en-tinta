@@ -143,18 +143,28 @@
           </div>
           ${c.partidos.map(([cl,rows])=>`
             <div class="cd-match ${e(cl)}">
-              <div class="cd-box">
-                ${rows.map(([r,score,pen])=>`
-                  <div class="cd-row">
-                    <div class="cd-team${c.clase==='final' && d.campeon && key(r)===key(d.campeon.equipo)?' colon':''}">
-                      ${esc(r,'cd-esc')}
-                      <span class="cd-name">${name(r)}</span>
+              <div class="cd-box${c.idaVuelta?' cd-ida-vuelta':''}">
+                ${rows.map(([r,a,b,p])=>{
+                  const global = c.idaVuelta ? Number(a)+Number(b) : a;
+                  const pen = c.idaVuelta ? p : b;
+
+                  return `
+                    <div class="cd-row">
+                      <div class="cd-team${c.clase==='final' && d.campeon && key(r)===key(d.campeon.equipo)?' colon':''}">
+                        ${esc(r,'cd-esc')}
+                        <span class="cd-name">${name(r)}</span>
+                      </div>
+                      <div class="cd-score">
+                        ${c.idaVuelta?`
+                          <span class="cd-ida">${e(a)}</span>
+                          <span class="cd-vuelta">${e(b)}</span>
+                          <span class="cd-global">${e(global)}</span>
+                        `:e(global)}
+                        ${pen!=null?`<span class="cd-pen">(${e(pen)})</span>`:''}
+                      </div>
                     </div>
-                    <div class="cd-score">
-                      ${e(score)}${pen!=null?`<span class="cd-pen">(${e(pen)})</span>`:''}
-                    </div>
-                  </div>
-                `).join('')}
+                  `;
+                }).join('')}
               </div>
             </div>
           `).join('')}
