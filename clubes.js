@@ -11,7 +11,64 @@ window.rsClubes = {
 
   /* ===== CLUBES ARGENTINOS ===== */
 
-"All Boys": {
+ "Aldosivi": {
+    ciudad: "Mar del Plata",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/tCWMHcTk/Aldosivi.png"
+  },
+  "Arsenal": {
+    ciudad: "Sarandí",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/MZ4nPFps/Arsenal.png"
+  },
+  "Banfield": {
+    ciudad: "Banfield",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/J4YGMp2C/Banfield.png"
+  },
+  "Central Córdoba (Santiago del Estero)": {
+    nombreAlternativo1: "Central Córdoba",
+    nombreAlternativo2: "Central Córdoba (SdE)",
+    ciudad: "Santiago del Estero",
+    provincia: "Santiago del Estero",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/W3pvDvd6/Central-Cordoba-Sd-E.png"
+  },
+  "Defensa y Justicia": {
+    ciudad: "Florencio Varela",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/zXg9GBdV/Defensa-y-Justicia.png"
+  },
+  "Godoy Cruz": {
+    ciudad: "Godoy Cruz",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3JQHpm0N/Godoy-Cruz.png"
+  },
+  "Lanús": {
+    ciudad: "Lanús",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3Rp35B06/Lanus.png"
+  },
+  "Patronato": {
+    ciudad: "Paraná",
+    provincia: "Entre Ríos",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/gktQshnf/Patronato.png"
+  },
+  "Sarmiento (Junín)": {
+    nombreAlternativo1: "Sarmiento",
+    ciudad: "Junín",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ZRfxm8kc/Sarmiento.png"
+  },
+  "All Boys": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
     pais: "Argentina",
