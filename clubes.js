@@ -165,6 +165,7 @@ window.rsClubes = {
   },
 
   "Defensores de Belgrano": {
+    nombreAlternativo1: "Def. de Belgrano",
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
     pais: "Argentina",
