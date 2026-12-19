@@ -470,7 +470,7 @@ window.rsClubes = {
     ciudad: "Campana",
     provincia: "Buenos Aires",
     pais: "Argentina",
-    escudo: ""
+    escudo: "https://i.postimg.cc/nhNGryNJ/Villa-Dalmine.png"
   },
 
   /* ===== CLUBES INTERNACIONALES ===== */
