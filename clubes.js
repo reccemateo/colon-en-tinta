@@ -119,6 +119,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/4xz68pV2/Boca-Juniors.png"
   },
 
+  "Central Córdoba (Rosario)": {
+    nombreAlternativo1: "Central Córdoba",
+    ciudad: "Rosario",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/fTj4NZq0/Central-Cordoba-Rosario.png"
+  },
+  
   "Central Córdoba (Santiago del Estero)": {
     nombreAlternativo1: "Central Córdoba",
     nombreAlternativo2: "Central Córdoba (SdE)",
@@ -177,6 +185,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/TwjS0q4B/Deportivo-Espanol.png"
   },
 
+  "Deportivo Morón": {
+    nombre: "Deportivo Morón",
+    ciudad: "Morón",
+    provincia: "Buenos Aires",
+    escudo: "https://i.postimg.cc/Yq99Vhjw/Deportivo-Moron.png"
+  },
+  
   "El Porvenir": {
     ciudad: "Gerli",
     provincia: "Buenos Aires",
@@ -201,6 +216,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/L6yKJZJK/Estudiantes.png"
   },
 
+  "Excursionistas": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/RZp4k4qY/Excursionistas.png"
+  },
+  
   "Ferro Carril Oeste": {
     nombreAlternativo1: "Ferro",
     ciudad: "Capital Federal",
@@ -370,6 +392,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/q7Zv2MjT/San-Martin-Tucuman.png"
   },
 
+  "San Telmo": {
+    ciudad: "Dock Sud",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/HWKDYx3t/San-Telmo.png"
+  },
+
   "Sarmiento (Junín)": {
     nombreAlternativo1: "Sarmiento",
     ciudad: "Junín",
@@ -378,6 +407,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/ZRfxm8kc/Sarmiento.png"
   },
 
+  "Sportivo Dock Sud": {
+    ciudad: "Dock Sud",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/htnSnvPy/Sp-Dock-Sud.png"
+  },
+  
   "Sportivo Italiano": {
     ciudad: "Ciudad Evita",
     provincia: "Buenos Aires",
