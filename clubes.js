@@ -17,69 +17,34 @@ window.rsClubes = {
     pais: "Argentina",
     escudo: "https://i.postimg.cc/tCWMHcTk/Aldosivi.png"
   },
-  "Arsenal": {
-    ciudad: "Sarandí",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/MZ4nPFps/Arsenal.png"
-  },
-  "Banfield": {
-    ciudad: "Banfield",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/J4YGMp2C/Banfield.png"
-  },
-  "Central Córdoba (Santiago del Estero)": {
-    nombreAlternativo1: "Central Córdoba",
-    nombreAlternativo2: "Central Córdoba (SdE)",
-    ciudad: "Santiago del Estero",
-    provincia: "Santiago del Estero",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/W3pvDvd6/Central-Cordoba-Sd-E.png"
-  },
-  "Defensa y Justicia": {
-    ciudad: "Florencio Varela",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/zXg9GBdV/Defensa-y-Justicia.png"
-  },
-  "Godoy Cruz": {
-    ciudad: "Godoy Cruz",
-    provincia: "Mendoza",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/3JQHpm0N/Godoy-Cruz.png"
-  },
-  "Lanús": {
-    ciudad: "Lanús",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/3Rp35B06/Lanus.png"
-  },
-  "Patronato": {
-    ciudad: "Paraná",
-    provincia: "Entre Ríos",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/gktQshnf/Patronato.png"
-  },
-  "Sarmiento (Junín)": {
-    nombreAlternativo1: "Sarmiento",
-    ciudad: "Junín",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/ZRfxm8kc/Sarmiento.png"
-  },
-  "All Boys": {
-    ciudad: "Capital Federal",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/tJS2TB1K/All-Boys.png"
-  },
+
   "Alianza Juventud Pringles": {
     nombreAlternativo1: "Alianza Juv. Pringles",
     ciudad: "San Luis",
     provincia: "San Luis",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/Vk7dJXFN/Juventud-Unida-(San-Luis).png"
+  },
+
+  "All Boys": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/tJS2TB1K/All-Boys.png"
+  },
+
+  "Almagro": {
+    ciudad: "José Ingenieros",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/BZxchzkH/Almagro.png"
+  },
+
+  "Almirante Brown": {
+    ciudad: "Isidro Casanova",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: ""
   },
 
   "Altos Hornos Zapla (Jujuy)": {
@@ -90,11 +55,84 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/MTrrmgQT/Altos-Hornos-Zapla.png"
   },
 
+  "Argentino de Quilmes": {
+    ciudad: "Quilmes",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3JqR281F/Argentino-Quilmes.png"
+  },
+
+  "Argentinos Juniors": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/vmqYrSq3/Argentinos-Juniors.png"
+  },
+
+  "Arsenal": {
+    ciudad: "Sarandí",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/MZ4nPFps/Arsenal.png"
+  },
+
+  "Atlanta": {
+    ciudad: "Villa Crespo",
+    provincia: "Ciudad de Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/jj5cSpTy/Atlanta.png"
+  },
+
+  "Atlético de Rafaela": {
+    nombreAlternativo1: "Atlético Rafaela",
+    ciudad: "Rafaela",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/pddrHbyN/Atletico-de-Rafaela.png"
+  },
+
   "Atlético Ledesma": {
     ciudad: "Ledesma",
     provincia: "Jujuy",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/jSL9LxwG/Atletico-Ledesma.png"
+  },
+
+  "Atlético Tucumán": {
+    ciudad: "San Miguel de Tuc.",
+    provincia: "Tucumán",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/Tws3sKfg/Atletico-Tucuman.png"
+  },
+
+  "Banfield": {
+    ciudad: "Banfield",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/J4YGMp2C/Banfield.png"
+  },
+
+  "Boca Juniors": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/4xz68pV2/Boca-Juniors.png"
+  },
+
+  "Central Córdoba (Santiago del Estero)": {
+    nombreAlternativo1: "Central Córdoba",
+    nombreAlternativo2: "Central Córdoba (SdE)",
+    ciudad: "Santiago del Estero",
+    provincia: "Santiago del Estero",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/W3pvDvd6/Central-Cordoba-Sd-E.png"
+  },
+
+  "Chacarita Juniors": {
+    ciudad: "Villa Maipú",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/pLdkjJWF/Chacarita-Juniors.png"
   },
 
   "Chaco For Ever": {
@@ -111,79 +149,25 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/4d9JhmML/Cipoletti.png"
   },
 
-  "Gimnasia y Tiro (Salta)": {
-    nombreAlternativo1: "Gimnasia y Tiro",
-    ciudad: "Salta",
-    provincia: "Salta",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/9XxzfdXn/Gimnasia-y-Tiro-(Salta).png"
-  },
-
-  "Independiente Rivadavia": {
-    nombreAlternativo1: "Indep'te Rivadavia",
-    ciudad: "Mendoza",
-    provincia: "Mendoza",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/FRKthyvr/Independiente-Rivadavia.png"
-  },
-
-  "Instituto": {
-    ciudad: "Córdoba",
-    provincia: "Córdoba",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/6pbD2Q4w/Instituto.png"
-  },
-
-  "Kimberley (Mar del Plata)": {
-    nombreAlternativo1: "Kimberley",
-    ciudad: "Mar del Plata",
+  "Defensa y Justicia": {
+    ciudad: "Florencio Varela",
     provincia: "Buenos Aires",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/nrd1RXJJ/Kimberley-Mar-del-Plata.png"
+    escudo: "https://i.postimg.cc/zXg9GBdV/Defensa-y-Justicia.png"
   },
 
-  "San Martín (Tucumán)": {
-    nombreAlternativo1: "San Martín",
-    ciudad: "San Miguel de Tuc.",
-    provincia: "Tucumán",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/q7Zv2MjT/San-Martin-Tucuman.png"
-  },
-  
-  "Argentinos Juniors": {
+  "Defensores de Belgrano": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/vmqYrSq3/Argentinos-Juniors.png"
+    escudo: "https://i.postimg.cc/2SJbxPDX/Defensores-de-Belgrano.png"
   },
 
-  "Atlético de Rafaela": {
-    nombreAlternativo1: "Atlético Rafaela",
-    ciudad: "Rafaela",
-    provincia: "Santa Fe",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/pddrHbyN/Atletico-de-Rafaela.png"
-  },
-
-  "Atlético Tucumán": {
-    ciudad: "San Miguel de Tuc.",
-    provincia: "Tucumán",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/Tws3sKfg/Atletico-Tucuman.png"
-  },
-
-  "Boca Juniors": {
-    ciudad: "Capital Federal",
+  "Deportivo Armenio": {
+    ciudad: "Ingeniero Maschwitz",
     provincia: "Buenos Aires",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/4xz68pV2/Boca-Juniors.png"
-  },
-
-  "Chacarita Juniors": {
-    ciudad: "Villa Maipú",
-    provincia: "Buenos Aires",
-    pais: "Argentina",
-    escudo: "https://i.postimg.cc/pLdkjJWF/Chacarita-Juniors.png"
+    escudo: ""
   },
 
   "Deportivo Español": {
@@ -191,6 +175,22 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/TwjS0q4B/Deportivo-Espanol.png"
+  },
+
+  "El Porvenir": {
+    ciudad: "Gerli",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/QdQdwR1g/El-Porvenir.png"
+  },
+
+  "Estudiantes (Caseros)": {
+    nombreAlternativo1: "Estudiantes",
+    nombreAlternativo2: "Estudiantes (Buenos Aires)",
+    ciudad: "Caseros",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/4dBSSfBH/Estudiantes-Caseros.png"
   },
 
   "Estudiantes (La Plata)": {
@@ -224,6 +224,21 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/8c6bbMtm/Gy-E-La-Plata.png"
   },
 
+  "Gimnasia y Tiro (Salta)": {
+    nombreAlternativo1: "Gimnasia y Tiro",
+    ciudad: "Salta",
+    provincia: "Salta",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/9XxzfdXn/Gimnasia-y-Tiro-(Salta).png"
+  },
+
+  "Godoy Cruz": {
+    ciudad: "Godoy Cruz",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3JQHpm0N/Godoy-Cruz.png"
+  },
+
   "Huracán": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
@@ -238,11 +253,63 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/bwvCWCYV/Independiente.png"
   },
 
+  "Independiente Rivadavia": {
+    nombreAlternativo1: "Indep'te Rivadavia",
+    ciudad: "Mendoza",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/FRKthyvr/Independiente-Rivadavia.png"
+  },
+
+  "Instituto (Córdoba)": {
+    nombreAlternativo1: "Instituto",
+    ciudad: "Córdoba",
+    provincia: "Córdoba",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/6pbD2Q4w/Instituto.png"
+  },
+
+  "Kimberley (Mar del Plata)": {
+    nombreAlternativo1: "Kimberley",
+    ciudad: "Mar del Plata",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/nrd1RXJJ/Kimberley-Mar-del-Plata.png"
+  },
+
+  "Lanús": {
+    ciudad: "Lanús",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3Rp35B06/Lanus.png"
+  },
+
+  "Los Andes": {
+    ciudad: "Lomas de Zamora",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/wv88zvzX/Los-Andes.png"
+  },
+
   "Newell's Old Boys": {
     ciudad: "Rosario",
     provincia: "Santa Fe",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/ZY6mRgLw/Newell-s.png"
+  },
+
+  "Nueva Chicago": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/zfT2nkmq/Nueva-Chicago.png"
+  },
+
+  "Patronato": {
+    ciudad: "Paraná",
+    provincia: "Entre Ríos",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/gktQshnf/Patronato.png"
   },
 
   "Platense": {
@@ -295,12 +362,51 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/L6jgR25P/San-Lorenzo.png"
   },
 
+  "San Martín (Tucumán)": {
+    nombreAlternativo1: "San Martín",
+    ciudad: "San Miguel de Tuc.",
+    provincia: "Tucumán",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/q7Zv2MjT/San-Martin-Tucuman.png"
+  },
+
+  "Sarmiento (Junín)": {
+    nombreAlternativo1: "Sarmiento",
+    ciudad: "Junín",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ZRfxm8kc/Sarmiento.png"
+  },
+
+  "Sportivo Italiano": {
+    ciudad: "Ciudad Evita",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/XvPs0Zk6/Sportivo-Italiano.png"
+  },
+
   "Talleres (Córdoba)": {
     nombreAlternativo1: "Talleres",
     ciudad: "Córdoba",
     provincia: "Córdoba",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/yYVCYCTC/Talleres-Cba.png"
+  },
+
+  "Talleres (Remedios de Escalada)": {
+    nombreAlternativo1: "Talleres",
+    nombreAlternativo2: "Talleres (RdE)",
+    ciudad: "Remedios de Escalada",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/fTjxjgy5/Talleres-(Rd-E).png"
+  },
+
+  "Temperley": {
+    ciudad: "Turdera",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/Kc7Kd3bq/Temperley.png"
   },
 
   "Tigre": {
@@ -322,6 +428,13 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/KYPmY4Fr/VS.png"
+  },
+
+  "Villa Dálmine": {
+    ciudad: "Campana",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: ""
   },
 
   /* ===== CLUBES INTERNACIONALES ===== */
