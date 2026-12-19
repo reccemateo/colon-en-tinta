@@ -47,6 +47,29 @@
     const rows=d.posiciones.map(([p,r,pt,pj,g,em,pe,gf,gc,dif,marca,campeon])=>`<tr class="${colon(r)?'colon':'rival'}${campeon?' tp-campeon':''}"><td class="tp-pos${marca?' '+e(marca):''}">${e(p)}</td><td class="tp-equipo">${esc(r,'tp-esc')} ${name(r)}</td>${[pt,pj,g,em,pe,gf,gc,dif].map((v,i)=>`<td class="tp-c${i===0?' tp-ptos':''}">${e(v)}</td>`).join('')}</tr>`).join('');
     return title('📊','Tabla de Posiciones')+`<table class="tp"><colgroup>${['pos','eq','pt','pj','g','e','p','gf','gc','dif'].map(c=>`<col class="${c}">`).join('')}</colgroup><thead><tr>${['Pos.','Equipo','Ptos.','PJ','G','E','P','GF','GC','Dif.'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${rows}</tbody><tfoot>${(d.referenciasPosiciones||[]).map(t=>`<tr><td colspan="10">${e(t)}</td></tr>`).join('')}</tfoot></table>`;
   }
+  function fotografia(f) {
+    if (!f || !f.url) return '';
+
+    const logo = "URL_DEL_LOGO_COLON_EN_TINTA";
+
+    return `
+      <figure class="foto-historica">
+        <div class="foto-marco">
+          <div class="foto-marco-interior">
+            <img class="foto-imagen"
+                 src="${e(f.url)}"
+                 alt="${e(f.epigrafe)}"
+                 loading="lazy">
+            <img class="foto-logo"
+                 src="${e(logo)}"
+                 alt="Colón en Tinta">
+          </div>
+        </div>
+        ${f.epigrafe?`<figcaption class="foto-epigrafe">${e(f.epigrafe)}</figcaption>`:''}
+        ${f.credito?`<div class="foto-credito">Foto: ${e(f.credito)}</div>`:''}
+      </figure>
+    `;
+  }
   function renderizar(id,d) {
     const root=typeof id==='string'?document.getElementById(id):id;
     if(!root) throw new Error('Contenedor de torneo no encontrado');
