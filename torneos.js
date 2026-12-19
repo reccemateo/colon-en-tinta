@@ -207,6 +207,25 @@
     return title('📊',d.tituloPosiciones || 'Tabla de Posiciones')+`<table class="tp"><colgroup>${['pos','eq','pt','pj','g','e','p','gf','gc','dif'].map(c=>`<col class="${c}">`).join('')}</colgroup><thead><tr>${['Pos.','Equipo','Ptos.','PJ','G','E','P','GF','GC','Dif.'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${rows}</tbody><tfoot>${(d.referenciasPosiciones||[]).map(t=>`<tr><td colspan="10">${e(t)}</td></tr>`).join('')}</tfoot></table>`;
   }
 
+  function fotografia(f) {
+    if (!f || !f.url) return '';
+
+    const logo = "";
+
+    return `
+      <figure class="foto-historica">
+        <div class="foto-marco">
+          <div class="foto-marco-interior">
+            <img class="foto-imagen" src="${e(f.url)}" alt="${e(f.epigrafe)}" loading="lazy">
+            ${logo?`<img class="foto-logo" src="${e(logo)}" alt="Colón en Tinta">`:''}
+          </div>
+        </div>
+        ${f.epigrafe?`<figcaption class="foto-epigrafe">${e(f.epigrafe)}</figcaption>`:''}
+        ${f.credito?`<div class="foto-credito">Foto: ${e(f.credito)}</div>`:''}
+      </figure>
+    `;
+  }
+
   function renderizar(id,d) {
     const root=typeof id==='string'?document.getElementById(id):id;
 
@@ -214,6 +233,8 @@
 
     try {
       let html='';
+
+      if(d.fotoInicial)html+=fotografia(d.fotoInicial);
 
       if(d.formato)html+=`<div class="sec">${title('📘','Formato')}<div class="sec-item">${e(d.formato.cantidad)}</div>${d.formato.parrafos.map(t=>`<div class="sec-p">${e(t)}</div>`).join('')}</div>`;
 
@@ -231,6 +252,8 @@
         const c=d.campeon;
         html+=`<div class="campeon"><div class="tit"><span>🏆⭐</span><span class="club">${esc(c.equipo,'esc')} ${name(c.equipo)}</span><span class="detalle"><i>${e(c.detalle)}</i></span></div><div class="torneo"><i>${e(c.torneo)}</i></div></div>`;
       }
+
+      if(d.fotoFinal)html+=fotografia(d.fotoFinal);
 
       root.innerHTML=html;
 
