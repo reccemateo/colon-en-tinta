@@ -56,6 +56,7 @@ window.rsClubes = {
   },
 
   "Argentino de Quilmes": {
+    nombreAlternativo1: "Argentino",
     ciudad: "Quilmes",
     provincia: "Buenos Aires",
     pais: "Argentina",
