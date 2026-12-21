@@ -1144,6 +1144,11 @@
   color:#000;
 }
 
+.tp .tp-pos.ascenso{
+  background:#77963e;
+  color:#fff;
+}
+
 .tp .tp-pos.descenso{
   background:rgb(195,70,70);
   color:#fff;
@@ -1177,6 +1182,15 @@
   white-space:nowrap;
   overflow:hidden;
   text-overflow:ellipsis;
+}
+
+/* REFERENCIAS NUMÉRICAS */
+
+.tp .tp-referencia{
+  color:#eb963c;
+  font-size:10px;
+  font-weight:600;
+  margin-left:3px;
 }
 
 /* ESCUDO */
