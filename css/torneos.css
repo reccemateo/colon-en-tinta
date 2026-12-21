@@ -1159,7 +1159,7 @@
   background:rgba(0,0,0,0.55);
 }
   
-.tp tbody tr.colon .tp-pos:not(.clasificado):not(.desempate):not(.descenso):not(.ascenso)
+.tp tbody tr.colon .tp-pos:not(.clasificado):not(.desempate):not(.descenso):not(.ascenso){
   background:rgba(0,0,0,0.55);
   color:#d9d9d9;
 }  
