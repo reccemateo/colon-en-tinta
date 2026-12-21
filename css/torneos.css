@@ -885,7 +885,7 @@
 
 /* placeholders para que la celda mantenga altura/centrado */
 .tarj:empty::before,
-.cambio-min:empty::before,{
+.cambio-min:empty::before{
   content:"";
   display:block;
   width:100%;
