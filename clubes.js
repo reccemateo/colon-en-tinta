@@ -34,7 +34,7 @@ window.rsClubes = {
   },
 
   "Almagro": {
-    ciudad: "José Ingenieros",
+    ciudad: "Capital Federal",
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/BZxchzkH/Almagro.png"
