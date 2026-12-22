@@ -1868,3 +1868,7 @@
   font-style: italic;
   text-align: center;
 }
+
+.sec:first-child > .sec-tit{
+  margin-top:0;
+}
