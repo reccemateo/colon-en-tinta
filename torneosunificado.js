@@ -65,7 +65,7 @@
 
         const r = item.equipo ?? item, c = club(r);
 
-        return `<td${colon(r)?' class="eq-colon"':''}><div class="eq-card">${item.marca?`<span class="eq-badge ${e(item.marca)}"></span>`:''}${esc(r,'eq-esc')}<div class="eq-nom">${name(r)}</div><div class="eq-ciu">${e(c.ciudad)}</div><div class="eq-pro">${e(c.provincia || c.pais)}</div></div></td>`;
+        return `<td${colon(r)?' class="eq-colon"':''}><div class="eq-card">${item.marca?`<span class="eq-badge ${e(item.marca)}"></span>`:''}${esc(r,'eq-esc')}<div class="eq-nom${decodificar(club(r).nombre).length > 20 ? ' nombre-largo' : ''}">${name(r)}</div><div class="eq-ciu">${e(c.ciudad)}</div><div class="eq-pro">${e(c.provincia || c.pais)}</div></div></td>`;
       });
 
       let rows = '';
