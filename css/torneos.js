@@ -50,7 +50,7 @@
 
       return `<tr class="${colon(r)?'colon':'rival'}${d.campeon && key(r)===key(d.campeon.equipo)?' tp-campeon':''}">
         <td class="tp-pos${marca?' '+e(marca):''}">${e(p)}</td>
-        <td class="tp-equipo">${esc(r,'tp-esc')} ${name(r)}${referencia?` <span class="tp-referencia">${e(referencia)}</span>`:''}</td>
+        <td class="tp-equipo${name(r).length > 24 ? ' nombre-largo' : ''}">${esc(r,'tp-esc')} ${name(r)}${referencia?` <span class="tp-referencia">${e(referencia)}</span>`:''}</td>
         ${[pt,pj,g,em,pe,gf,gc,dif].map((v,i)=>`<td class="tp-c${i===0?' tp-ptos':''}">${e(v)}</td>`).join('')}
       </tr>`;
     }).join('');
