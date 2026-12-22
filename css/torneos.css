@@ -1667,6 +1667,11 @@
   box-sizing:border-box;
 }
 
+.nota-texto{
+  font-size:12px;
+  line-height:1.4;
+}
+
 /* BARRA LATERAL */
 
 .nota::before{
@@ -1681,6 +1686,10 @@
 }
 
 /* VARIANTES */
+
+.nota.comun::before{
+  background:#888;
+}
 
 .nota.promocion::before{
   background:#ffd600;
@@ -1879,13 +1888,4 @@
   font-size: 10px;
   font-style: italic;
   text-align: center;
-}
-
-.nota.comun::before{
-  background:#888;
-}
-
-.nota-texto{
-  font-size:12px;
-  line-height:1.4;
 }
