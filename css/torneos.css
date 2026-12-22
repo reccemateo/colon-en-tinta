@@ -1549,8 +1549,10 @@
   justify-content:flex-start;
   text-align:left;
   white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
+  overflow:visible;
+  text-overflow:clip;
+  flex:0 0 auto;
+  min-width:max-content;
 }
 
 .fe-etapa-fecha{
@@ -1571,9 +1573,7 @@
   overflow:hidden;
   text-overflow:ellipsis;
   text-transform: none;
-}  
-  
-.fe-etapa-nom{ flex:0 0 auto; }
+}
 
 .fe-etapa-fecha{ flex:0 0 80px; }
 
@@ -1610,9 +1610,9 @@
 }
 
 .fe-fase-tit{
-  background:rgba(255,255,255,0.8);
+  background:rgba(255,255,255,0.10);
+  color:#fff;
   border:1px solid #000;
-  color:#222;
   font-family:Merriweather, serif;
   font-size:12px;
   letter-spacing:.5px;
@@ -1657,6 +1657,10 @@
 }
 
 /* VARIANTES */
+
+.nota.promocion::before{
+  background:#ffd600;
+}
 
 .nota.descenso::before{
   background:rgb(225,65,65);
