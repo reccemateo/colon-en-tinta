@@ -32,7 +32,7 @@
   const nombre = club(r).nombre;
   const partes = nombre.match(/^(.*?)\s*(\([^()]+\))$/);
 
-  return partes
+  return partes && decodificar(nombre).length > 24
     ? `${e(partes[1])}<span class="m-localidad">${e(partes[2])}</span>`
     : e(nombre);
 }
