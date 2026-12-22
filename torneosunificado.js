@@ -28,6 +28,15 @@
 
   const name = r => e(club(r).nombre);
 
+  function nombreFixture(r) {
+  const nombre = club(r).nombre;
+  const partes = nombre.match(/^(.*?)\s*(\([^()]+\))$/);
+
+  return partes
+    ? `${e(partes[1])}<span class="m-localidad">${e(partes[2])}</span>`
+    : e(nombre);
+}
+  
   function esc(r, tipo) {
     const url = e(club(r).escudo);
     if (!url) return '';
@@ -179,7 +188,7 @@
 
     if(!m.local) return `<div class="ct-box libre-box">${fecha}<div class="match-libre">LIBRE</div></div>`;
 
-    return `<div class="${m.etapa?'fe':'ct-box'}">${fecha}<details class="match-item"><summary><span class="match-row"><span class="match-local"><span class="m-name">${name(m.local)}</span>${esc(m.local,'escudo')}</span><span class="match-score-box"><b class="match-score">${e(m.resultado)}</b>${m.penales?`<span class="match-score-pen">${e(m.penales)}</span>`:''}</span><span class="match-visita">${esc(m.visitante,'escudo')}<span class="m-name">${name(m.visitante)}</span></span><span class="match-plus"></span></span></summary><div class="match-extra"><div class="match-extra-line"></div>${(m.tituloGoles != null || String(m.resultado).split('-').some(n => Number(n) > 0)) ? `<div class="match-subtitulo">${e(m.tituloGoles ?? 'GOLES')}</div>` : ''}<div class="goles-grid">${m.golesMin?golesMin(m.golesMin[0],m.local)+golesMin(m.golesMin[1],m.visitante):goles(m.goles?.[0],m.local)+goles(m.goles?.[1],m.visitante)}</div>${tanda(m)}${formaciones(m)}${m.extraHTML||''}</div></details></div>`;
+    return `<div class="${m.etapa?'fe':'ct-box'}">${fecha}<details class="match-item"><summary><span class="match-row"><span class="match-local"><span class="m-name">${nombreFixture(m.local)}</span>${esc(m.local,'escudo')}</span><span class="match-score-box"><b class="match-score">${e(m.resultado)}</b>${m.penales?`<span class="match-score-pen">${e(m.penales)}</span>`:''}</span><span class="match-visita">${esc(m.visitante,'escudo')}<span class="m-name">${nombreFixture(m.visitante)}</span></span><span class="match-plus"></span></span></summary><div class="match-extra"><div class="match-extra-line"></div>${(m.tituloGoles != null || String(m.resultado).split('-').some(n => Number(n) > 0)) ? `<div class="match-subtitulo">${e(m.tituloGoles ?? 'GOLES')}</div>` : ''}<div class="goles-grid">${m.golesMin?golesMin(m.golesMin[0],m.local)+golesMin(m.golesMin[1],m.visitante):goles(m.goles?.[0],m.local)+goles(m.goles?.[1],m.visitante)}</div>${tanda(m)}${formaciones(m)}${m.extraHTML||''}</div></details></div>`;
   }
 
   function resumen(d) {
