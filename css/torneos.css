@@ -1686,6 +1686,10 @@
   background:#ffd600;
 }
 
+.nota.ascenso::before{
+  background:#77963e;
+}
+
 .nota.descenso::before{
   background:rgb(225,65,65);
 }
