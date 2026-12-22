@@ -62,6 +62,14 @@ window.rsClubes = {
     pais: "Argentina",
     escudo: "https://i.postimg.cc/y65FN8kq/Alvarado.png"
   },
+
+  "Argentino (Rosario)": {
+    nombreAlternativo1: "Argentino",
+    ciudad: "Rosario",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/kGnVYTR6/Argentino-Rosario.png"
+  },
   
   "Argentino de Quilmes": {
     nombreAlternativo1: "Argentino",
@@ -166,6 +174,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/4d9JhmML/Cipoletti.png"
   },
 
+  "Colegiales": {
+    ciudad: "Munro",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/L5pyCgpV/Colegiales.png"
+  },
+  
   "Defensa y Justicia": {
     ciudad: "Florencio Varela",
     provincia: "Buenos Aires",
@@ -490,6 +505,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/PqWXDpTt/Tigre.png"
   },
 
+  "Tiro Federal (Rosario)": {
+    nombreAlternativo1: "Tiro Federal",
+    ciudad: "Rosario",
+    provincia: "Santa Fe",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/vT8QRB7q/Tiro-Federal.png"
+  },
+  
   "Unión": {
     ciudad: "Santa Fe",
     provincia: "Santa Fe",
