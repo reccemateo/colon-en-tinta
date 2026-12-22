@@ -1704,7 +1704,8 @@
 }
   
 .nota-eq{
-  display:flex;
+  display:grid;
+  grid-template-columns:120px minmax(0,1fr);
   align-items:center;
   gap:10px;
 }
