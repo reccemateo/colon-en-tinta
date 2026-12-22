@@ -225,7 +225,7 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/RZp4k4qY/Excursionistas.png"
   },
   
-  "Ferro Carril Oeste": {
+  "Ferro": {
     nombreAlternativo1: "Ferro",
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
