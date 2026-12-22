@@ -270,6 +270,17 @@
   overflow:hidden;
 }
 
+.m-name{
+  white-space:normal;
+  line-height:1.15;
+}
+
+.m-localidad{
+  display:block;
+  font-size:0.85em;
+  line-height:1.1;
+}
+
 .m-main{
   display:block;
   font-size:inherit;
@@ -1185,8 +1196,8 @@
 }
 
 .tp .tp-equipo.nombre-largo{
-  font-size:10px;
-  letter-spacing:-0.3px;
+  font-size:12px;
+  letter-spacing:-0.2px;
 }
 
 /* REFERENCIAS NUMÉRICAS */
