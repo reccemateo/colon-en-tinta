@@ -55,6 +55,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/MTrrmgQT/Altos-Hornos-Zapla.png"
   },
 
+  "Alvarado (Mar del Plata)": {
+    nombreAlternativo1: "Alvarado",
+    ciudad: "Mar del Plata",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/y65FN8kq/Alvarado.png"
+  },
+  
   "Argentino de Quilmes": {
     nombreAlternativo1: "Argentino",
     ciudad: "Quilmes",
@@ -188,10 +196,15 @@ window.rsClubes = {
   },
 
   "Deportivo Morón": {
-    nombre: "Deportivo Morón",
     ciudad: "Morón",
     provincia: "Buenos Aires",
     escudo: "https://i.postimg.cc/Yq99Vhjw/Deportivo-Moron.png"
+  },
+
+  "Deportivo Roca": {
+    ciudad: "General Roca",
+    provincia: "Río Negro",
+    escudo: "https://i.postimg.cc/qv3LPzCB/Deportivo-Roca.png"
   },
   
   "El Porvenir": {
@@ -247,6 +260,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/8c6bbMtm/Gy-E-La-Plata.png"
   },
 
+  "Gimnasia y Esgrima (Mendoza)": {
+    nombreAlternativo1: "Gimnasia y Esgrima",
+    ciudad: "Mendoza",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/T3zbg012/Gy-E-Mendoza.png"
+  },
+  
   "Gimnasia y Tiro (Salta)": {
     nombreAlternativo1: "Gimnasia y Tiro",
     ciudad: "Salta",
@@ -290,6 +311,14 @@ window.rsClubes = {
     provincia: "Córdoba",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/6pbD2Q4w/Instituto.png"
+  },
+
+  "Juventud Antoniana (Salta)": {
+    nombreAlternativo1: "Juventud Antoniana",
+    ciudad: "Salta",
+    provincia: "Salta",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/Y9bjnzrt/Juv-Antoniana-(Salta).png"
   },
 
   "Kimberley (Mar del Plata)": {
@@ -385,6 +414,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/L6jgR25P/San-Lorenzo.png"
   },
 
+  "San Martín (Mendoza)": {
+    nombreAlternativo1: "San Martín",
+    ciudad: "Mendoza",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/RZCcW71g/San-Martin-Mendoza.png"
+  },
+  
   "San Martín (Tucumán)": {
     nombreAlternativo1: "San Martín",
     ciudad: "San Miguel de Tuc.",
