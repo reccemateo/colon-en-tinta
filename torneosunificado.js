@@ -243,6 +243,40 @@
     `;
   }
 
+  function nota(n) {
+    return `<div class="nota ${e(n.tipo)}">
+      <div class="nota-tit">${e(n.titulo)}</div>
+      ${n.texto?`<div class="nota-texto">${e(n.texto)}</div>`:''}
+      ${(n.equipos||[]).map(x=>`
+        <div class="nota-eq">
+          <span class="nota-eq-main">
+            ${esc(x.equipo,'nota-esc')}${name(x.equipo)}
+          </span>
+          <span class="nota-eq-motivo">${e(x.motivo)}</span>
+        </div>
+      `).join('')}
+    </div>`;
+  }
+
+  function fase(d) {
+    let html='';
+
+    if(d.fixture)
+      html+=title('📅',d.tituloFixture || 'Fixture')+
+        d.fixture.map(partido).join('');
+
+    if(d.notaFixture)
+      html+=nota(d.notaFixture);
+
+    if(d.fixture && d.resumenPorRueda>0)
+      html+=resumen(d);
+
+    if(d.posiciones)
+      html+=posiciones(d);
+
+    return html;
+  }
+
   function renderizar(id,d) {
     const root=typeof id==='string'?document.getElementById(id):id;
 
@@ -256,14 +290,20 @@
       if(d.formato)html+=`<div class="sec">${title('📘','Formato')}<div class="sec-item">${e(d.formato.cantidad)}</div>${d.formato.parrafos.map(t=>`<div class="sec-p">${e(t)}</div>`).join('')}</div>`;
 
       if(d.equipos)html+=equipos(d);
+
       if(d.notaEquipos)html+=`<div class="cd-nota">${e(d.notaEquipos)}</div>`;
-      if(d.fixture)html+=title('📅',d.tituloFixture || 'Fixture')+d.fixture.map(partido).join('');
-      if(d.resumenPorRueda>0)html+=resumen(d);
-      if(d.posiciones)html+=posiciones(d);
+
+      html+=fase(d);
+
+      for(const f of d.fases||[])
+        html+=fase(f);
+
       if(d.cuadro)html+=cuadro(d);
+
       if(d.eliminatorias)html+=title('⚔️','Fase Eliminatoria')+d.eliminatorias.map(partido).join('');
 
-      for(const n of d.notas||[])html+=`<div class="nota ${e(n.tipo)}"><div class="nota-tit">${e(n.titulo)}</div>${(n.equipos||[]).map(x=>`<div class="nota-eq"><span class="nota-eq-main">${esc(x.equipo,'nota-esc')}${name(x.equipo)}</span><span class="nota-eq-motivo">${e(x.motivo)}</span></div>`).join('')}</div>`;
+      for(const n of d.notas||[])
+        html+=nota(n);
 
       if(d.campeon) {
         const c=d.campeon;
