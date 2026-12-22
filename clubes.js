@@ -226,7 +226,6 @@ window.rsClubes = {
   },
   
   "Ferro": {
-    nombreAlternativo1: "Ferro",
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
     pais: "Argentina",
