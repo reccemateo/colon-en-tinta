@@ -1164,7 +1164,11 @@
   background:rgb(195,70,70);
   color:#fff;
 }
-  
+
+.tp .tp-pos.reclasificacion{
+  background:#eb963c;
+  color:#fff;
+}
 .tp tr.tp-campeon td:not(.tp-pos){
   background:rgba(220,220,220,.25);
 }
