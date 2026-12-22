@@ -1184,6 +1184,11 @@
   text-overflow:ellipsis;
 }
 
+.tp .tp-equipo.nombre-largo{
+  font-size:10px;
+  letter-spacing:-0.3px;
+}
+
 /* REFERENCIAS NUMÉRICAS */
 
 .tp .tp-referencia{
