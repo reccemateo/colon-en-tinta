@@ -129,6 +129,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/J4YGMp2C/Banfield.png"
   },
 
+  "Barracas Central": {
+    ciudad: "Capital Federal",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/259rNTtS/Barracas-Central.png"
+  },
+  
   "Boca Juniors": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
