@@ -273,6 +273,9 @@
 
     if(d.posiciones)
       html+=posiciones(d);
+    if(d.notaPosiciones)
+      html+=nota(d.notaPosiciones);
+    return html;
 
     return html;
   }
