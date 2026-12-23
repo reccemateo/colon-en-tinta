@@ -124,6 +124,35 @@
   color:#fff;
 }
 
+.eq-badge.ascenso-decreto{
+  background:#5a875a;
+  color:#fff;
+}
+
+.eq-badge.ascenso-decreto::after{
+  content:"\25B2";
+}
+
+.ref-ico.ascenso-decreto{
+  width:18px;
+  height:18px;
+  min-width:18px;
+  background:#5a875a;
+  color:#fff;
+  border-radius:3px;
+  flex-shrink:0;
+  font-size:0;
+  box-shadow:
+    0 0 0 1px rgba(0,0,0,.9) inset,
+    0 1px 2px rgba(0,0,0,.35);
+}
+
+.ref-ico.ascenso-decreto::before{
+  content:"\25B2";
+  display:block;
+  font-size:8px;
+  line-height:1;
+}
 .eq-esc svg{
   width:50px;
   height:50px;
