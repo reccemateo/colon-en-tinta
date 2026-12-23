@@ -311,7 +311,7 @@
 
       if(d.campeon) {
         const c=d.campeon;
-        html+=`<div class="campeon"><div class="tit"><span>🏆⭐</span><span class="club">${esc(c.equipo,'esc')} ${name(c.equipo)}</span><span class="detalle"><i>${e(c.detalle)}</i></span></div><div class="torneo"><i>${e(c.torneo)}</i></div></div>`;
+        html+=`<div class="campeon"><div class="tit"><span class="campeon-icono${c.categoria === 2 ? ' plata' : ''}">${c.categoria === 2 ? '🏆' : '🏆⭐'}</span><span class="club">${esc(c.equipo,'esc')} ${name(c.equipo)}</span><span class="detalle"><i>${e(c.detalle)}</i></span></div><div class="torneo"><i>${e(c.torneo)}</i></div></div>`;
       }
 
       if(d.fotoFinal)html+=fotografia(d.fotoFinal);
