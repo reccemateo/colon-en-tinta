@@ -303,7 +303,8 @@
 
       if(d.cuadro)html+=cuadro(d);
 
-      if(d.eliminatorias)html+=title('⚔️','Fase Eliminatoria')+d.eliminatorias.map(partido).join('');
+      if(d.eliminatorias)
+      html+=title('⚔️',d.tituloEliminatorias || 'Fase Eliminatoria')+d.eliminatorias.map(partido).join('');
 
       for(const n of d.notas||[])
         html+=nota(n);
