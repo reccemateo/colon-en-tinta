@@ -1149,6 +1149,11 @@
 
 /* POSICIONES ESPECIALES */
 
+.tp .tp-pos.campeon{
+  background:#d4af37;
+  color:#000;
+}
+
 .tp .tp-pos.clasificado{
   background:rgb(143,188,230);
   color:#000;
@@ -1173,9 +1178,6 @@
   background:#eb963c;
   color:#fff;
 }
-.tp tr.tp-campeon td:not(.tp-pos){
-  background:rgba(220,220,220,.25);
-}
 
 /* FILA COLÓN */
 
@@ -1183,7 +1185,7 @@
   background:rgba(0,0,0,0.55);
 }
   
-.tp tbody tr.colon .tp-pos:not(.clasificado):not(.desempate):not(.descenso):not(.ascenso){
+.tp tbody tr.colon .tp-pos:not(.clasificado):not(.desempate):not(.descenso):not(.ascenso):not(.campeon):not(.reclasificacion){
   background:rgba(0,0,0,0.55);
   color:#d9d9d9;
 }  
