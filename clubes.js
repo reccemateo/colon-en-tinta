@@ -393,7 +393,7 @@ window.rsClubes = {
     ciudad: "San Rafael",
     provincia: "Mendoza",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/4dffcXVV/Huracan-San-Rafael.webp"
+    escudo: "https://i.postimg.cc/cCYdy6ND/Huracan-de-San-Rafael.png"
   },
   
   "Independiente": {
