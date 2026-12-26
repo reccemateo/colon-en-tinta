@@ -123,6 +123,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/jSL9LxwG/Atletico-Ledesma.png"
   },
 
+  "Atlético Regina": {
+    ciudad: "Villa Regina",
+    provincia: "Río Negro",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/J4rHMQS2/Atletico-Regina.webp"
+  },
+  
   "Atlético Tucumán": {
     ciudad: "San Miguel de Tuc.",
     provincia: "Tucumán",
@@ -256,6 +263,13 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/TwjS0q4B/Deportivo-Espanol.png"
   },
 
+  "Deportivo Mandiyú": {
+    ciudad: "Corrientes",
+    provincia: "Corrientes",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/qvtRvDwt/Deportivo-Mandiyu.png"
+  },
+  
   "Deportivo Morón": {
     ciudad: "Morón",
     provincia: "Buenos Aires",
