@@ -267,7 +267,8 @@ window.rsClubes = {
     ciudad: "Corrientes",
     provincia: "Corrientes",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/qvtRvDwt/Deportivo-Mandiyu.png"
+    escudo: "https://i.postimg.cc/qvtRvDwt/Deportivo-Mandiyu.png",
+    sinFiltro: true,
   },
   
   "Deportivo Morón": {
@@ -393,7 +394,8 @@ window.rsClubes = {
     ciudad: "San Rafael",
     provincia: "Mendoza",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/cCYdy6ND/Huracan-de-San-Rafael.png"
+    escudo: "https://i.postimg.cc/cCYdy6ND/Huracan-de-San-Rafael.png",
+    sinFiltro: true,
   },
   
   "Independiente": {
