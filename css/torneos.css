@@ -32,6 +32,11 @@
   margin:2px 0;
 }
 
+.formato-camiseta{
+  display:inline-block;
+  filter:grayscale(100%);
+}
+
 /* ===== TABLA DE EQUIPOS PARTICIPANTES ===== */
   
 .rotulo{
