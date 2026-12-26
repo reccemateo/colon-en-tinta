@@ -136,6 +136,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/259rNTtS/Barracas-Central.png"
   },
   
+  "Belgrano (Córdoba)": {
+    nombreAlternativo1: "Belgrano",
+    ciudad: "Córdoba",
+    provincia: "Córdoba",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ncH5vK5W/Belgrano.png"
+  },
+  
   "Boca Juniors": {
     ciudad: "Capital Federal",
     provincia: "Buenos Aires",
@@ -160,6 +168,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/W3pvDvd6/Central-Cordoba-Sd-E.png"
   },
 
+  "Central Norte (Salta)": {
+    nombreAlternativo1: "Central Norte",
+    ciudad: "Salta",
+    provincia: "Salta",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/5t6jjCb6/Central-Norte-Salta.png"
+  },
+  
   "Chacarita Juniors": {
     ciudad: "Villa Maipú",
     provincia: "Buenos Aires",
@@ -174,11 +190,18 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/ZqptGS0Z/Chaco-For-Ever.png"
   },
 
-  "Cipoletti": {
-    ciudad: "Cipoletti",
+  "Cipolletti": {
+    ciudad: "Cipolletti",
     provincia: "Río Negro",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/4d9JhmML/Cipoletti.png"
+  },
+
+  "Círculo Deportivo": {
+    ciudad: "Nicanor Otamendi",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/GtrcP8wy/Circulo-Deportivo.png"
   },
 
   "Colegiales": {
@@ -274,6 +297,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/gJvCXZCL/General-Lamadrid.png"
   },
 
+  "Gimnasia y Esgrima (Jujuy)": {
+    nombreAlternativo1: "Gimnasia y Esgrima",
+    ciudad: "San Salvador de Jujuy",
+    provincia: "Jujuy",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3xQZX3dD/Gy-E-Jujuy.png"
+  },
+  
   "Gimnasia y Esgrima (La Plata)": {
     nombreAlternativo1: "Gimnasia y Esgrima",
     ciudad: "La Plata",
@@ -363,6 +394,14 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/wv88zvzX/Los-Andes.png"
+  },
+
+  "Los Andes (San Juan)": {
+    nombreAlternativo1: "Los Andes",
+    ciudad: "Rawson",
+    provincia: "San Juan",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/jjp8Fyjz/Los-Andes-San-Juan.png"
   },
 
   "Newell's Old Boys": {
@@ -467,6 +506,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/ZRfxm8kc/Sarmiento.png"
   },
 
+  "Sarmiento (Resistencia)": {
+    nombreAlternativo1: "Sarmiento",
+    ciudad: "Resistencia",
+    provincia: "Chaco",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/pLyqVsh8/Sarmiento-(Resistencia).png"
+  },
+  
   "Sportivo Dock Sud": {
     ciudad: "Dock Sud",
     provincia: "Buenos Aires",
