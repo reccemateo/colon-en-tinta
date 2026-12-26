@@ -100,6 +100,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/jj5cSpTy/Atlanta.png"
   },
 
+  "Atlético de la Juventud Alianza": {
+    nombreAlternativo1: "Atl. de la Juventud Alianza",
+    ciudad: "Santa Lucía",
+    provincia: "San Juan",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/QC8pMGYj/Atl-Juventud-Alianza.png"
+  },
+  
   "Atlético de Rafaela": {
     nombreAlternativo1: "Atlético Rafaela",
     ciudad: "Rafaela",
@@ -134,6 +142,14 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/259rNTtS/Barracas-Central.png"
+  },
+
+  "Bartolomé Mitre (Posadas)": {
+    nombreAlternativo1: "Bartolomé Mitre",
+    ciudad: "Posadas",
+    provincia: "Misiones",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/htWt8bgJ/Bartolome-Mitre.png"
   },
   
   "Belgrano (Córdoba)": {
@@ -374,6 +390,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/6pbD2Q4w/Instituto.png"
   },
 
+  "Jorge Newbery (Junín)": {
+    nombreAlternativo1: "Jorge Newbery",
+    ciudad: "Junín",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/P55TQ69t/Jorge-Newbery-Junin.png"
+  },
+  
   "Juventud Antoniana (Salta)": {
     nombreAlternativo1: "Juventud Antoniana",
     ciudad: "Salta",
