@@ -38,11 +38,32 @@
 }
   
   function esc(r, tipo) {
-    const url = e(club(r).escudo);
+    const c = club(r);
+    const url = e(c.escudo);
     if (!url) return '';
-    const fixture = tipo === 'escudo', placa = tipo === 'eq-esc';
-    const attrs = fixture ? ' width="1.2em" height="1.2em" style="display:block; filter: grayscale(70%);"' : placa && !colon(r) ? ' preserveAspectRatio="xMidYMid slice"' : '';
-    const image = fixture ? 'x="0" y="0" width="100" height="100"' : placa ? 'width="100" height="100" filter="url(#white-to-alpha)"' : 'x="-0.5" y="-0.5" width="101" height="101" filter="url(#white-to-alpha-hard)"' + (tipo === 'tp-esc' ? ' clip-path="url(#crop-escudo)"' : '');
+
+    const fixture = tipo === 'escudo';
+    const placa = tipo === 'eq-esc';
+
+    const attrs = fixture
+      ? ' width="1.2em" height="1.2em" style="display:block; filter: grayscale(70%);"'
+      : placa && !colon(r)
+        ? ' preserveAspectRatio="xMidYMid slice"'
+        : '';
+
+    const filtro = c.sinFiltro
+      ? ''
+      : placa
+        ? ' filter="url(#white-to-alpha)"'
+        : ' filter="url(#white-to-alpha-hard)"';
+
+    const image = fixture
+      ? 'x="0" y="0" width="100" height="100"'
+      : placa
+        ? 'width="100" height="100"' + filtro
+        : 'x="-0.5" y="-0.5" width="101" height="101"' + filtro +
+          (tipo === 'tp-esc' ? ' clip-path="url(#crop-escudo)"' : '');
+
     return `<span class="${tipo}"><svg viewBox="0 0 100 100"${attrs}><image href="${url}" ${image}/></svg></span>`;
   }
 
