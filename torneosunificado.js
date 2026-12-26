@@ -290,7 +290,7 @@
 
       if(d.fotoInicial)html+=fotografia(d.fotoInicial);
 
-      if(d.formato)html+=`<div class="sec">${title('📘','Formato')}<div class="sec-item">${e(d.formato.cantidad)}</div>${d.formato.parrafos.map(t=>`<div class="sec-p">${t}</div>`).join('')}</div>`;
+      if(d.formato)html+=`<div class="sec">${title('📘','Formato')}<div class="sec-item">${e(d.formato.cantidad).replace('🎽', '<span class="formato-camiseta">🎽</span>')}</div>${d.formato.parrafos.map(t=>`<div class="sec-p">${t}</div>`).join('')}</div>`;
 
       if(d.equipos)html+=equipos(d);
 
