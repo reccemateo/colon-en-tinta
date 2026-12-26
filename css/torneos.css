@@ -1821,7 +1821,40 @@
   height:100%;
   display:block;
   filter:grayscale(70%);
-}  
+}
+
+/* NOTAS - ANCHO AUTOMÁTICO DE CLUBES */
+
+.nota:has(> .nota-eq){
+  display:grid;
+  grid-template-columns:fit-content(55%) minmax(0,1fr);
+  column-gap:12px;
+  row-gap:2px;
+  align-items:center;
+}
+
+.nota > :not(.nota-eq){
+  grid-column:1 / -1;
+}
+
+.nota .nota-eq{
+  display:contents;
+}
+
+.nota .nota-eq-main{
+  grid-column:1;
+  width:auto;
+  min-width:0;
+  max-width:none;
+  white-space:normal;
+}
+
+.nota .nota-eq-motivo{
+  grid-column:2;
+  width:auto;
+  min-width:0;
+  text-align:left;
+}
   
 /* ===== CAMPEÓN -PLACA- ===== */
 .campeon{
