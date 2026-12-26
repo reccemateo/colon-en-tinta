@@ -1219,6 +1219,11 @@
   color:#fff;
 }
 
+.tp .tp-pos.desempate-clasificacion{
+  background:#8295a8;
+  color:#000;
+}
+
 /* FILA COLÓN */
 
 .tp tbody tr.colon td:not(.tp-pos){
