@@ -267,7 +267,7 @@ window.rsClubes = {
     ciudad: "Corrientes",
     provincia: "Corrientes",
     pais: "Argentina",
-    escudo: "https://i.postimg.cc/qvtRvDwt/Deportivo-Mandiyu.png",
+    escudo: "https://i.postimg.cc/XJj5vSvK/Deportivo-Mandiyu.png",
     sinFiltro: true,
   },
   
