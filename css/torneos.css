@@ -623,6 +623,7 @@
   border:1px solid #000;
   gap:1px;
   padding:0 2px;
+  filter:grayscale(100%);
 }
 
 .gol-icon .mult{
