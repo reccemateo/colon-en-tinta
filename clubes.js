@@ -343,6 +343,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/j5n1G0L4/Huracansvg.png"
   },
 
+  "Huracán (Comodoro Rivadavia)": {
+    nombreAlternativo1: "Huracán",
+    ciudad: "Comodoro Rivadavia",
+    provincia: "Chubut",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/y6MyxQD7/Huracan-Com-Riv.png"
+  },
+  
   "Independiente": {
     ciudad: "Avellaneda",
     provincia: "Buenos Aires",
@@ -475,6 +483,14 @@ window.rsClubes = {
     escudo: "https://i.postimg.cc/L6jgR25P/San-Lorenzo.png"
   },
 
+  "San Lorenzo (Mar del Plata)": {
+    nombreAlternativo1: "San Lorenzo",
+    ciudad: "Mar del Plata",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/v8f6qQmG/San-Lorenzo-MDP.png"
+  },
+
   "San Martín (Mendoza)": {
     nombreAlternativo1: "San Martín",
     ciudad: "Mendoza",
@@ -526,6 +542,13 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/XvPs0Zk6/Sportivo-Italiano.png"
+  },
+
+  "Sportivo Patria": {
+    ciudad: "Formosa",
+    provincia: "Formosa",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/3wHnb3sP/Sportivo-Patria-(Formosa).png"
   },
 
   "Talleres (Córdoba)": {
