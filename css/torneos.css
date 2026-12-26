@@ -1214,6 +1214,11 @@
   color:#fff;
 }
 
+.tp .tp-pos.libertadores{
+  background:#8b6ba8;
+  color:#fff;
+}
+
 /* FILA COLÓN */
 
 .tp tbody tr.colon td:not(.tp-pos){
