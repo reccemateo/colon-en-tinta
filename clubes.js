@@ -281,6 +281,13 @@ window.rsClubes = {
     provincia: "Río Negro",
     escudo: "https://i.postimg.cc/qv3LPzCB/Deportivo-Roca.png"
   },
+
+  "Desamparados": {
+    ciudad: "San Juan",
+    provincia: "San Juan",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/ncvPyBNW/Desamparados-San-Juan.png"
+  },
   
   "El Porvenir": {
     ciudad: "Gerli",
@@ -380,6 +387,14 @@ window.rsClubes = {
     pais: "Argentina",
     escudo: "https://i.postimg.cc/y6MyxQD7/Huracan-Com-Riv.png"
   },
+
+  "Huracán (San Rafael)": {
+    nombreAlternativo1: "Huracán",
+    ciudad: "San Rafael",
+    provincia: "Mendoza",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/6QHHLjvn/Huracan-San-Rafael.png"
+  },
   
   "Independiente": {
     ciudad: "Avellaneda",
@@ -476,6 +491,13 @@ window.rsClubes = {
     provincia: "Buenos Aires",
     pais: "Argentina",
     escudo: "https://i.postimg.cc/RCjrNYsp/Platense.png"
+  },
+
+  "Puerto Comercial": {
+    ciudad: "Ingeniero White",
+    provincia: "Buenos Aires",
+    pais: "Argentina",
+    escudo: "https://i.postimg.cc/mk4QCzVY/Puerto-Comercial-(IW).webp"
   },
 
   "Quilmes": {
